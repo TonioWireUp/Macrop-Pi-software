@@ -1,14 +1,4 @@
-Macro-Pi Software
-DISCLAIMER: This project is based on a model of macropad developed over Thingiverse. The project is question is https://www.thingiverse.com/thing:5817044 by GJR22 (Gianni Ruiz). 
-I just decided to develop my own firmware version and programming app for windows. If you want to do the same check out the 3D files for this model and I suggest you use them because they are really well made.
-
-My version consists of the following hardware
--Lithium ION battery (Beware of the riscs when handiling a charged cell) 
--TP4056 charger module
--Any kind of schottky diode
--Switch (for power)
--x10 cherry MX switches.
--SD1306 0.96" display# ⌨️ Macro-Pi Software
+# ⌨️ Macro-Pi Software
 
 ![Platform](https://img.shields.io/badge/Platform-Raspberry%20Pi%20Pico%20W-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
 ![Language](https://img.shields.io/badge/Software-Python%20(Windows)-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -71,13 +61,3 @@ Once the macropad is powered on and running:
 ## 📐 Schematics
 
 *Wiring diagrams and schematics are currently in progress and will be added soon!*
--Digital Encoder
--Raspberry Pi pico W
--a bunch of wire and patient
-
-In this repository you'll find the firmware for the pico as well as the python software to controll it and programm it via OTA. YES OTA, once you flash for the first time the firmware via USB you can use the python 
-script to upload a new firmware. 
-
-A bit of a guide on how to use the python software, go in the SYS INFO on the device, press K1 which enables WiFi AP, connect to its wifi (Password is: 12345678) and then use the software on you pc.
-
-Schematics coming soon!

@@ -61,3 +61,6 @@ Once the macropad is powered on and running:
 ## 📐 Schematics
 
 *Wiring diagrams and schematics are currently in progress and will be added soon!*
+
+
+Any suggestion are more than welcome!!

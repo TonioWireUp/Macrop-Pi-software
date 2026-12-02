@@ -9,6 +9,7 @@ Custom firmware and a companion Windows configurator for a wireless, battery-pow
 > [!NOTE]
 > **Hardware Attribution & 3D Files**  
 > The physical enclosure and layout are based on the [Macropad design by GJR22 (Gianni Ruiz) on Thingiverse](https://www.thingiverse.com/thing:5817044). The STL files are very well engineered—if you want to build your own unit, grab the 3D files there before flashing this firmware.
+This repository contains AI generated code snippets
 
 ---
 

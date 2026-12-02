@@ -1,0 +1,6 @@
+# Compiled binaries and build artifacts
+build/
+.pio/
+
+# Local VS Code Arduino/editor settings
+.vscode/

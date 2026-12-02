@@ -559,7 +559,7 @@ void executeAction(const String& act) {
     KeyboardBLE.consumerPress(KEY_MUTE);
     delay(10);
     KeyboardBLE.consumerRelease();
-  } else if (act.startsWith("SHIFT:")) {
+  }else if (act.startsWith("SHIFT:")) {
     String target = act.substring(6);
     KeyboardBLE.press(KEY_LEFT_SHIFT);
     if (target == "TAB") {
@@ -570,7 +570,8 @@ void executeAction(const String& act) {
       KeyboardBLE.press(KEY_RETURN);
     } else if (target.length() > 0) {
       KeyboardBLE.press(target.charAt(0));
-    }
+  }
+ }
 }
 
 void handleEncoderStep(int step) {

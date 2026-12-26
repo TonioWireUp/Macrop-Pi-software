@@ -1,0 +1,116 @@
+{
+  "modes": [
+    {
+      "name": "Macro",
+      "knob": "VOL",
+      "labels": [
+        "CPY",
+        "PST",
+        "<<",
+        "||",
+        ">>",
+        "ALL",
+        "CUT",
+        "CHR",
+        "TFY",
+        "GMN"
+      ],
+      "actions": [
+        "CTRL:c",
+        "CTRL:v",
+        "MEDIA:PREV",
+        "MEDIA:PLAY",
+        "MEDIA:NEXT",
+        "CTRL:a",
+        "CTRL:z",
+        "APP:chrome",
+        "APP:spotify:",
+        "APP:\"C:\\Users\\comet\\AppData\\Local\\Google\\Gemini\\Gemini.exe\""
+      ]
+    },
+    {
+      "name": "FUSION",
+      "knob": "ZOOM",
+      "labels": [
+        "w",
+        "r",
+        "c",
+        "y",
+        "e",
+        "--",
+        "--",
+        "--",
+        "--",
+        "--"
+      ],
+      "actions": [
+        "KEY:w",
+        "KEY:r",
+        "KEY:c",
+        "KEY:y",
+        "KEY:e",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE"
+      ]
+    },
+    {
+      "name": "Number",
+      "knob": "VOL",
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "0"
+      ],
+      "actions": [
+        "KEY:1",
+        "KEY:2",
+        "KEY:3",
+        "KEY:4",
+        "KEY:5",
+        "KEY:6",
+        "KEY:7",
+        "KEY:8",
+        "KEY:9",
+        "KEY:0"
+      ]
+    },
+    {
+      "name": "TexMac",
+      "knob": "VOL",
+      "labels": [
+        "eqa",
+        "lim",
+        "fra",
+        "int",
+        "K5",
+        "K6",
+        "K7",
+        "K8",
+        "K9",
+        "--"
+      ],
+      "actions": [
+        "KEY:\\eqnarray\\n",
+        "KEY:\\lim\\n",
+        "KEY:\\frac\\n",
+        "KEY:\\int\\n",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE"
+      ]
+    }
+  ]
+}
